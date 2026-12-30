@@ -7,6 +7,9 @@ export default {
   },
   origin: "http://api.durhack-dev.com",
   frontendOrigin: "http://durhack-dev.com",
+  cors: {
+    allowedOrigins: []
+  },
   session: {
     cookie: {
       name: "durhack-session",
