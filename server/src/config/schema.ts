@@ -105,10 +105,15 @@ export const durhackOptionsSchema = z
     "Event timings are impossible. Should have start < checkInCloses < end.",
   )
 
+export const corsOptionsSchema = z.object({
+  allowedOrigins: z.array(z.url()),
+})
+
 export const configSchema = z.object({
   listen: listenOptionsSchema,
   origin: z.url(),
   frontendOrigin: z.url(),
+  cors: corsOptionsSchema,
   session: sessionOptionsSchema,
   cookieSigning: cookieSigningOptionsSchema,
   keycloak: keycloakOptionsSchema,

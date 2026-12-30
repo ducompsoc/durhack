@@ -27,6 +27,7 @@ export const {
   listen: listenConfig,
   origin,
   frontendOrigin,
+  cors: corsConfig,
   session: sessionConfig,
   cookieSigning: cookieSigningConfig,
   keycloak: keycloakConfig,

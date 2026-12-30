@@ -4,6 +4,9 @@ import type { DeepPartial } from "@/types/deep-partial"
 export default {
   origin: "https://api.durhack.com",
   frontendOrigin: "https://durhack.com",
+  cors: {
+    allowedOrigins: ["https://archive-2025--durhack.netlify.app", "https://archive-2026--durhack.netlify.app"],
+  },
   session: {
     cookie: {
       name: "__Secure-durhack-session",

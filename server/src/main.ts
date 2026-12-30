@@ -2,7 +2,7 @@ import { createServer } from "node:http"
 import { App } from "@otterhttp/app"
 import { cors } from "corstisol"
 
-import { frontendOrigin, listenConfig, origin } from "@/config"
+import { frontendOrigin, listenConfig, origin, corsConfig } from "@/config"
 import { Request } from "@/request"
 import { Response } from "@/response"
 import { routesApp } from "@/routes"
@@ -18,7 +18,7 @@ const app = new App<Request, Response>({
 app
   .use(
     cors({
-      origin: frontendOrigin,
+      origin: [frontendOrigin, ...corsConfig.allowedOrigins],
       allowedHeaders: ["content-type", "if-match", "if-none-match", "if-modified", "if-unmodified"],
       exposedHeaders: ["etag"],
       credentials: true,
