@@ -2,7 +2,7 @@ import { createServer } from "node:http"
 import { App } from "@otterhttp/app"
 import { cors } from "corstisol"
 
-import { frontendOrigin, listenConfig, origin, corsConfig } from "@/config"
+import { corsConfig, frontendOrigin, listenConfig, origin } from "@/config"
 import { Request } from "@/request"
 import { Response } from "@/response"
 import { routesApp } from "@/routes"
